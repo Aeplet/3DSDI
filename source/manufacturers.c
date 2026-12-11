@@ -45,7 +45,7 @@ void get_manufacturer_name(uint8_t mid, char* buffer) {
             set_buffer_string(buffer, "Phison");
             break;
         case 0x28:
-            set_buffer_string(buffer, "Barun Electronics");
+            set_buffer_string(buffer, "Lexar");
             break;
         case 0x31:
             set_buffer_string(buffer, "Silicon Power");
@@ -90,7 +90,7 @@ void get_manufacturer_name(uint8_t mid, char* buffer) {
             set_buffer_string(buffer, "Taishin");
             break;
         case 0xAD:
-            set_buffer_string(buffer, "Longsys");
+            set_buffer_string(buffer, "Lexar");
             break;
         case 0x6F:
             set_buffer_string(buffer, "Netac");
